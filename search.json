@@ -1,5 +1,12 @@
 [
   {
+    "objectID": "slides.html",
+    "href": "slides.html",
+    "title": "Slides",
+    "section": "",
+    "text": "Use as setas do teclado para navegar, F para tela cheia, S para as notas do apresentador, M para o menu e ? para a lista de atalhos. Cada apresentação também pode ser exportada em PDF (atalho E e depois imprimir).\n\n\n00Introdução à genômicaO que é genômica, por que estudar genomas e como a disciplina está organizada.\n\n\n01Genomas procarióticosNucleoide, plasmídeos, operons, densidade gênica e o conceito de espécie em procariotos.\n\n\n02Genomas eucarióticosCromatina, centrômeros, telômeros, famílias gênicas, pseudogenes e DNA repetitivo.\n\n\n03Genomas organelares, virais e elementos transponíveisEndossimbiose, mitocôndrias e cloroplastos, vírus, viroides e transposons.\n\n\n04Genômica comparativaOrtologia, alinhamento de genomas, dN/dS, sintenia e pangenoma.\n\n\n05Sequenciamento de DNADas três gerações de sequenciamento, de Sanger a nanoporos.\n\n\n06Montagem de genomasLeituras, formatos, cobertura, grafos de montagem, N50 e BUSCO.\n\n\n07Predição de genes e anotaçãoMascaramento de repetições, predição ab initio e por evidências, anotação funcional.\n\n\n08TranscritômicaMicroarranjos, SAGE, CAGE e RNA-seq; normalização e expressão diferencial.\n\n\n09MetagenômicaAmplicon e shotgun, MAGs e a diversidade microbiana sem cultivo.\n\n\n10Epigenética e epigenômicaMetilação do DNA, modificações de histonas, imprinting e técnicas do epigenoma.\n\n\n11Projeto Genoma Humano e SNPsHistória do projeto, do rascunho ao genoma T2T, e a variação humana.\n\n\n12Genes de doenças humanas e farmacogenômicaLigação, associação, sequenciamento clínico, tratamentos e resposta a fármacos.\n\n\n13Genética do câncerOncogenes, supressores de tumor, modelo de Knudson e oncologia de precisão.\n\n\n14Perfil de DNA e DNA forenseSTRs, parentesco, amostras degradadas, misturas e novas fronteiras.\n\n\n15Edição genômicaMeganucleases, ZFN, TALEN e CRISPR/Cas: mecanismo, usos e ética."
+  },
+  {
     "objectID": "modulos/index.html",
     "href": "modulos/index.html",
     "title": "Módulos",
